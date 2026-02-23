@@ -86,3 +86,7 @@ docker-compose logs -f irecman
 ## Image Size
 
 The final Docker image is approximately **40-50 MB**, making it lightweight and efficient for deployment.
+
+## Repository
+
+GitHub remote: `https://github.com/Manoj-irec/proj1.git`
